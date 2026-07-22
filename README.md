@@ -37,3 +37,10 @@ The system detects vehicles, assigns unique tracking IDs, detects line-crossing 
 - AI-based Speed Detection
 
 ---
+
+## 🎥 Tutorial
+
+Watch the complete tutorial on the CV Orbit YouTube channel.
+[https://youtu.be/GmqPDXdOMS4](https://youtu.be/EI2DxgwnG4s)
+
+⭐ If you find this project useful, don't forget to star the repository!
